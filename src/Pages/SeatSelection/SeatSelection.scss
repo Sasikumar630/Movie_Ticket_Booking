@@ -1,0 +1,447 @@
+.seat-page{
+
+padding:40px;
+
+max-width:1200px;
+
+margin:auto;
+
+text-align:center;
+
+}
+
+.screen{
+
+width:70%;
+
+margin:30px auto;
+
+padding:15px;
+
+background:#d1d5db;
+
+border-radius:50% 50% 0 0;
+
+font-weight:bold;
+
+letter-spacing:2px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+.seat-grid{
+
+display:grid;
+
+grid-template-columns:repeat(10,45px);
+
+justify-content:center;
+
+gap:12px;
+
+margin:40px 0;
+
+}
+
+.summary{
+
+margin-top:40px;
+
+padding:30px;
+
+border-radius:12px;
+
+background:#f3f4f6;
+
+}
+
+.summary button{
+
+margin-top:20px;
+
+padding:14px 35px;
+
+background:#e50914;
+
+color:white;
+
+border:none;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-size:18px;
+
+}
+
+.summary button:disabled{
+
+background:gray;
+
+cursor:not-allowed;
+
+}
+
+@media(max-width:768px){
+
+.seat-grid{
+
+grid-template-columns:repeat(5,45px);
+
+}
+
+.screen{
+
+width:100%;
+
+}
+
+}
+
+.legend{
+
+display:flex;
+
+justify-content:center;
+
+gap:40px;
+
+margin:30px 0;
+
+flex-wrap:wrap;
+
+}
+
+.legend>div{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.box{
+
+width:25px;
+
+height:25px;
+
+border-radius:6px;
+
+}
+
+.price-info{
+
+margin-bottom:30px;
+
+line-height:2;
+
+}
+
+.seat-layout{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+align-items:center;
+
+}
+
+.seat-row{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+.row-name{
+
+font-size:22px;
+
+font-weight:bold;
+
+width:30px;
+
+}
+
+.seat-group{
+
+display:flex;
+
+gap:10px;
+
+}
+
+.aisle{
+
+width:40px;
+
+}
+
+.screen-container{
+
+margin:40px auto;
+
+width:80%;
+
+}
+
+.screen-light{
+
+height:20px;
+
+background:linear-gradient(
+
+90deg,
+
+transparent,
+
+#90caf9,
+
+transparent
+
+);
+
+filter:blur(15px);
+
+}
+
+.screen{
+
+padding:18px;
+
+background:#d1d5db;
+
+border-radius:100px 100px 0 0;
+
+font-weight:bold;
+
+letter-spacing:5px;
+
+font-size:18px;
+
+}
+
+.seat-category {
+  width: 100%;
+  text-align: left;
+  margin: 30px 0 15px;
+  padding-left: 60px;
+  color: #2563eb;
+  font-size: 22px;
+  font-weight: bold;
+  border-left: 5px solid #2563eb;
+}
+
+.seat-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.row-name {
+  width: 40px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.seat-group {
+  display: flex;
+  gap: 10px;
+}
+
+.seat-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.aisle {
+  width: 35px;
+}
+
+.movie-details-top {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  margin: 25px auto;
+  max-width: 900px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,.12);
+}
+
+.movie-details-top img {
+  width: 150px;
+  border-radius: 12px;
+}
+
+.movie-info h2 {
+  margin-bottom: 10px;
+}
+
+.movie-info p {
+  margin: 6px 0;
+  font-size: 17px;
+}
+
+/* ================= Mobile View ================= */
+
+@media (max-width: 768px) {
+
+  .seat-page {
+    padding: 20px 15px;
+  }
+
+  .movie-details-top {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .movie-details-top img {
+    width: 140px;
+  }
+
+  .movie-info h2 {
+    font-size: 22px;
+  }
+
+  .movie-info p {
+    font-size: 15px;
+  }
+
+  .seat-category {
+    padding-left: 15px;
+    font-size: 20px;
+  }
+
+  .seat-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .row-name {
+    width: auto;
+    font-size: 18px;
+  }
+
+  .seat-group {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .aisle {
+    width: 15px;
+  }
+
+  .screen-container {
+    width: 100%;
+  }
+
+  .screen {
+    width: 100%;
+    font-size: 16px;
+    letter-spacing: 2px;
+  }
+
+  .summary {
+    padding: 20px;
+  }
+
+  .summary h2 {
+    font-size: 22px;
+  }
+
+  .summary p {
+    font-size: 16px;
+  }
+
+  .summary button {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .legend {
+    gap: 15px;
+  }
+}
+
+/* ================= Small Mobile ================= */
+
+@media (max-width: 480px) {
+
+  .seat-page {
+    padding: 15px 10px;
+  }
+
+  .movie-details-top img {
+    width: 120px;
+  }
+
+  .movie-info h2 {
+    font-size: 20px;
+  }
+
+  .movie-info p {
+    font-size: 14px;
+  }
+
+  .seat-category {
+    font-size: 18px;
+    padding-left: 10px;
+  }
+
+  .row-name {
+    font-size: 16px;
+  }
+
+  .seat-group {
+    gap: 6px;
+  }
+
+  .aisle {
+    width: 10px;
+  }
+
+  .screen {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .summary {
+    padding: 15px;
+  }
+
+  .summary h2 {
+    font-size: 20px;
+  }
+
+  .summary p {
+    font-size: 14px;
+  }
+
+  .summary button {
+    font-size: 16px;
+  }
+}
+

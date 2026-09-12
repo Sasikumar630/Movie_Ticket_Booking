@@ -1,0 +1,257 @@
+.page-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #e50914;
+  margin-bottom: 30px;
+}
+
+.summary-page {
+  min-height: 100vh;
+  background: #f4f6f9;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-card{
+
+width:500px;
+
+background:white;
+
+padding:35px;
+
+border-radius:18px;
+
+box-shadow:0 8px 30px rgba(0,0,0,.15);
+
+}
+
+.summary-card h2{
+
+text-align:center;
+
+margin-bottom:25px;
+
+}
+
+.summary-row{
+
+display:flex;
+
+justify-content:space-between;
+
+margin:18px 0;
+
+font-size:18px;
+
+}
+
+.summary-row.total{
+
+font-size:22px;
+
+font-weight:bold;
+
+color:#e50914;
+
+}
+
+
+
+.summary-card button{
+
+width:100%;
+
+padding:15px;
+
+margin-top:25px;
+
+border:none;
+
+background:#e50914;
+
+color:white;
+
+font-size:18px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+}
+
+.summary-card button:hover{
+
+background:#c40710;
+
+}
+
+hr{
+
+margin:20px 0;
+
+}
+
+.movie-section {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.movie-section img {
+  width: 140px;
+  border-radius: 12px;
+}
+
+.movie-info h2 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.movie-info p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.summary-card hr {
+  margin: 20px 0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+  font-size: 17px;
+}
+
+.total {
+  font-size: 22px;
+  color: #e50914;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  background: #e50914;
+  color: white;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c40812;
+}
+
+
+/* ================= Tablet ================= */
+
+@media (max-width: 768px) {
+
+  .summary-page {
+    padding: 20px 15px;
+  }
+
+  .page-title {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .summary-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 25px 20px;
+  }
+
+  .movie-section {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .movie-section img {
+    width: 150px;
+  }
+
+  .movie-info h2 {
+    font-size: 24px;
+  }
+
+  .movie-info p {
+    font-size: 15px;
+  }
+
+  .summary-row {
+    font-size: 16px;
+    gap: 15px;
+  }
+
+  .summary-row.total,
+  .total {
+    font-size: 20px;
+  }
+
+  .summary-card button {
+    font-size: 17px;
+    padding: 14px;
+  }
+}
+
+/* ================= Mobile ================= */
+
+@media (max-width: 480px) {
+
+  .summary-page {
+    padding: 15px 10px;
+  }
+
+  .page-title {
+    font-size: 26px;
+    margin-bottom: 20px;
+  }
+
+  .summary-card {
+    width: 100%;
+    padding: 18px 15px;
+    border-radius: 12px;
+  }
+
+  .movie-section img {
+    width: 120px;
+  }
+
+  .movie-info h2 {
+    font-size: 20px;
+  }
+
+  .movie-info p {
+    font-size: 14px;
+  }
+
+  .summary-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 15px;
+  }
+
+  .summary-row strong {
+    word-break: break-word;
+  }
+
+  .summary-row.total,
+  .total {
+    font-size: 18px;
+  }
+
+  .summary-card button {
+    font-size: 16px;
+    padding: 13px;
+  }
+}

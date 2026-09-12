@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+}
+
+.footer {
+  width: 100%;
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 18px 15px;
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 40px;
+  overflow-x: hidden;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .footer {
+    padding: 16px 12px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .footer {
+    padding: 14px 10px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
